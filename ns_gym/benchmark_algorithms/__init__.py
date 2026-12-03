@@ -7,7 +7,6 @@ from .AlphaZero.alphazero import AlphaZeroAgent, AlphaZeroNetwork
 from .PPO.PPO import PPO, PPOActor, PPOCritic
 from .DDPG import DDPG
 from .rats import RATS
-from .SURF import SURFDiscrete, SURFContinuous
 
 
 __all__ = [
@@ -22,6 +21,4 @@ __all__ = [
     "PPOActor",
     "PPOCritic",
     "DDPG",
-    "RATS",
-    "SURFDiscrete",
-    "SURFContinuous"]
+    "RATS"]
