@@ -18,6 +18,10 @@ NS-Gym has implementations of the following algorithms:
 - :py:class:`Deep Q-Network <ns_gym.benchmark_algorithms.DQN>`
 - :py:class:`AlphaZero <ns_gym.benchmark_algorithms.AlphaZeroAgent>`
 - :py:class:`Policy Augmented MCTS <ns_gym.benchmark_algorithms.PAMCTS>`
+- SURF (Surprise, smooth, forget, refit): a model-based agent that adapts a pretrained Bayesian world model online when its predictions stop matching the environment, and plans on it with a risk-sensitive (CVaR) cross-entropy method. It has two variants:
+
+  - :py:class:`SURFDiscrete <ns_gym.benchmark_algorithms.SURFDiscrete>` for the FrozenLake and Bridge grid worlds.
+  - :py:class:`SURFContinuous <ns_gym.benchmark_algorithms.SURFContinuous>` for continuous-action environments such as MuJoCo Ant and Pendulum.
 - `ADA-MCTS` (Code included and runnable on NS-Gym envs though it needs to be refactored for API compliance)
 - `RATS` (Code included and runnable on NS-Gym envs but it needs to be refactored for API compliance)
 
