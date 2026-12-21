@@ -36,19 +36,19 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
         </tr>
           <tr>
           <td>2</td>
-          <td>pudovikoff</td>
-          <td>MLE-Replan/DQN/SAC</td>
-          <td>0.633333</td>
-          <td>0.366667</td>
-          <td>0.366732</td>
-        </tr>
-        <tr>
-          <td>3</td>
           <td>Kumar20-21</td>
           <td>Dynamic VI/LQR/QR-SAC</td>
           <td>0.666667</td>
           <td>0.333333</td>
           <td>0.111177</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>pudovikoff</td>
+          <td>MLE-Replan/DQN/SAC</td>
+          <td>0.633333</td>
+          <td>0.366667</td>
+          <td>0.366732</td>
         </tr>
         <tr>
           <td>4</td>
