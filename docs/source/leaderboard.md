@@ -34,7 +34,7 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
           <td>0.332233</td>
           <td>0.000066</td>
         </tr>
-          <tr>
+        <tr>
           <td>2</td>
           <td>Kumar20-21</td>
           <td>Dynamic VI/LQR/QR-SAC</td>
@@ -44,14 +44,6 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
         </tr>
         <tr>
           <td>3</td>
-          <td>pudovikoff</td>
-          <td>MLE-Replan/DQN/SAC</td>
-          <td>0.633333</td>
-          <td>0.366667</td>
-          <td>0.366732</td>
-        </tr>
-        <tr>
-          <td>4</td>
           <td>micahr234</td>
           <td>MOUSE+sequence model+history/MOUSE/-</td>
           <td>0.666667</td>
@@ -59,12 +51,20 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
           <td>0.333400</td>
         </tr>
         <tr>
-          <td>5</td>
+          <td>3</td>
           <td>micahr234</td>
           <td>MOUSE+MLP+no history/MOUSE/-</td>
           <td>0.666667</td>
           <td>0.333333</td>
           <td>0.333400</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>pudovikoff</td>
+          <td>MLE-Replan/DQN/SAC</td>
+          <td>0.633333</td>
+          <td>0.366667</td>
+          <td>0.366732</td>
         </tr>
       </tbody>
     </table>
