@@ -215,14 +215,14 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
           <td>0.333333</td>
         </tr>
         <tr>
-          <td>3</td>
+          <td>2</td>
           <td>micahr234</td>
           <td>MOUSE+sequence model+history/MOUSE/-</td>
           <td>0.333333</td>
           <td>0.333333</td>
         </tr>
         <tr>
-          <td>4</td>
+          <td>2</td>
           <td>micahr234</td>
           <td>MOUSE+MLP+no history/MOUSE/-</td>
           <td>0.333333</td>
