@@ -45,7 +45,7 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
         <tr>
           <td>3</td>
           <td>micahr234</td>
-          <td>MOUSE+sequence model+history/MOUSE/-</td>
+          <td>MOUSE+sequence model+history/MOUSE/Baseline PPO</td>
           <td>0.666667</td>
           <td>0.333333</td>
           <td>0.333400</td>
@@ -53,7 +53,7 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
         <tr>
           <td>3</td>
           <td>micahr234</td>
-          <td>MOUSE+MLP+no history/MOUSE/-</td>
+          <td>MOUSE+MLP+no history/MOUSE/Baseline PPO</td>
           <td>0.666667</td>
           <td>0.333333</td>
           <td>0.333400</td>
@@ -117,13 +117,13 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
               <tr>
                 <td>4</td>
                 <td>micahr234</td>
-                <td>MOUSE+sequence model+history/MOUSE/-</td>
+                <td>MOUSE+sequence model+history/MOUSE/Baseline PPO</td>
                 <td>568.996</td>
               </tr>
               <tr>
                 <td>5</td>
                 <td>micahr234</td>
-                <td>MOUSE+MLP+no history/MOUSE/-</td>
+                <td>MOUSE+MLP+no history/MOUSE/Baseline PPO</td>
                 <td>567.229</td>
               </tr>
             </tbody>
@@ -164,13 +164,13 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
               <tr>
                 <td>4</td>
                 <td>micahr234</td>
-                <td>MOUSE+sequence model+history/MOUSE/-</td>
+                <td>MOUSE+sequence model+history/MOUSE/Baseline PPO</td>
                 <td>568.996</td>
               </tr>
               <tr>
                 <td>5</td>
                 <td>micahr234</td>
-                <td>MOUSE+MLP+no history/MOUSE/-</td>
+                <td>MOUSE+MLP+no history/MOUSE/Baseline PPO</td>
                 <td>567.229</td>
               </tr>
             </tbody>
@@ -217,14 +217,14 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
         <tr>
           <td>2</td>
           <td>micahr234</td>
-          <td>MOUSE+sequence model+history/MOUSE/-</td>
+          <td>MOUSE+sequence model+history/MOUSE/Baseline PPO</td>
           <td>0.333333</td>
           <td>0.333333</td>
         </tr>
         <tr>
           <td>2</td>
           <td>micahr234</td>
-          <td>MOUSE+MLP+no history/MOUSE/-</td>
+          <td>MOUSE+MLP+no history/MOUSE/Baseline PPO</td>
           <td>0.333333</td>
           <td>0.333333</td>
         </tr>
@@ -285,13 +285,13 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
               <tr>
                 <td>4</td>
                 <td>micahr234</td>
-                <td>MOUSE+MLP+no history/MOUSE/-</td>
+                <td>MOUSE+MLP+no history/MOUSE/Baseline PPO</td>
                 <td>0.00253916</td>
               </tr>
               <tr>
                 <td>5</td>
                 <td>micahr234</td>
-                <td>MOUSE+sequence model+history/MOUSE/-</td>
+                <td>MOUSE+sequence model+history/MOUSE/Baseline PPO</td>
                 <td>0.08414263</td>
               </tr>
             </tbody>
@@ -332,13 +332,13 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
               <tr>
                 <td>4</td>
                 <td>micahr234</td>
-                <td>MOUSE+MLP+no history/MOUSE/-</td>
+                <td>MOUSE+MLP+no history/MOUSE/Baseline PPO</td>
                 <td>0.00323941</td>
               </tr>
               <tr>
                 <td>5</td>
                 <td>micahr234</td>
-                <td>MOUSE+sequence model+history/MOUSE/-</td>
+                <td>MOUSE+sequence model+history/MOUSE/Baseline PPO</td>
                 <td>0.08204777</td>
               </tr>
             </tbody>
