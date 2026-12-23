@@ -28,7 +28,7 @@ We mainly evaluate based on:
 
    *Unnotify and partial-notify categories.*
 
-3. **Resilience**: a good algorithm needs a robust policy that still thrives with slight perturbations. We want to measure the agent's performance immediately after the change, before the agent has time to adapt. To measure this, we froze your policy (or your current estimation of the MDP, or both) and perturbs the non-stationarity settings. We consider both the retention ratio and its relative performance with respect to our oracle solution. To get ranked on this leaderboard, agents have to pass a specific performance threshold.
+3. **Resilience**: a good algorithm needs a robust policy that still thrives with slight perturbations. We want to measure the agent's performance immediately after the change, before the agent has time to adapt. To measure this, we froze your policy (or your current estimation of the MDP, or both) and perturbs the non-stationarity settings. We consider both the retention ratio and its relative performance with respect to our oracle solution. Submissions are ranked by immediate drop, then by recovery time; ties share a rank. To get ranked on this leaderboard, agents have to pass a specific performance threshold.
 
    *Fully-notify only.*
 
