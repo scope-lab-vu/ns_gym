@@ -30,7 +30,7 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
           <td>1</td>
           <td>Jazhyc</td>
           <td>Context-Aware PPO/PPO/PPO</td>
-          <td>0.711111</td>
+          <td>0.733333</td>
           <td>0.332233</td>
           <td>0.000066</td>
         </tr>
