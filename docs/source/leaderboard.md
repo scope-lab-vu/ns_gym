@@ -30,8 +30,8 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
           <td>1</td>
           <td>Jazhyc</td>
           <td>Context-Aware PPO/PPO/PPO</td>
-          <td>0.711111</td>
-          <td>0.332233</td>
+          <td>0.733333</td>
+          <td>0.331223</td>
           <td>0.000066</td>
         </tr>
         <tr>
@@ -40,7 +40,7 @@ This leaderboard mirrors the four competition criteria described in [Evaluating 
           <td>Dynamic VI/LQR/QR-SAC</td>
           <td>0.666667</td>
           <td>0.333333</td>
-          <td>0.111177</td>
+          <td>0.000066</td>
         </tr>
         <tr>
           <td>3</td>
